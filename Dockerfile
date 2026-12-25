@@ -32,7 +32,7 @@ RUN set -eu; \
 # The tag rides along with the digest: it names the image the apk call below expects, which a bare digest hides
 # from anyone reading the file. No version in this comment: Dependabot bumps the FROM line, not the prose, so a
 # number written here would silently go stale.
-FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
+FROM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 # api or worker: both processes ship in the same image, the entrypoint picks one.
 ARG TARGET=api
 ENV TARGET=${TARGET} \
